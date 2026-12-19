@@ -2,10 +2,10 @@
 <animations>
   <animation
     id="cat"
-    title="Miso and the Very Important Box"
+    title="Lunch Court"
     src="/a/cat.txt"
-    duration="60"
-    languages="en,ko,es,pt-BR,ja,ru"
-    description="Two cats and a very important cardboard box."
+    duration="180"
+    languages="en"
+    description="The devilish cat Biscuit steals their owner's burger. Justice is served, but not in the way the owner wanted."
   />
 </animations>
