@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<animations>
+  <animation
+    id="cat"
+    title="Miso and the Very Important Box"
+    src="/a/cat.txt"
+    duration="60"
+    languages="en,ko,es,pt-BR,ja,ru"
+    description="Two cats and a very important cardboard box."
+  />
+</animations>
