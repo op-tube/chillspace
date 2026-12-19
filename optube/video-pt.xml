@@ -1,0 +1,368 @@
+<?xml version='1.0' encoding='utf-8'?>
+<chillvideo lang="pt">
+  <narrated>
+    <video>
+      <title>Tentei não fazer nada por 30 dias - eis o que aconteceu</title>
+      <script>
+        <line>Bem-vindo ao experimento mais calmo da internet.</line>
+        <line>Por trinta dias eu não fiz nada, de propósito, dez minutos por dia.</line>
+        <line>A primeira semana foi estranhamente difícil. Não fazer nada faz bastante barulho.</line>
+        <line>Na segunda semana, o silêncio deixou de ser uma emergência.</line>
+        <line>Afinal, não fazer nada é só estar onde você já está.</line>
+        <line>Era essa a técnica toda. Fique quanto tempo quiser.</line>
+      </script>
+    </video>
+    <video>
+      <title>Por que isso é tão relaxante?</title>
+      <script>
+        <line>Não tem enredo, não tem aposta e não tem botão de pular.</line>
+        <line>Seu cérebro não estava quebrado; ele só estava esperando permissão.</line>
+        <line>Aqui nada está pedindo para você ser interessante.</line>
+        <line>Pode soltar o ar agora. Esse é o vídeo inteiro.</line>
+      </script>
+    </video>
+    <video>
+      <title>Uma manhã lenta em uma vila tranquila</title>
+      <script>
+        <line>A padaria acorda antes de todo mundo.</line>
+        <line>Em algum lugar um bule está fazendo bem o único trabalho dele.</line>
+        <line>A vila inteira segue o mesmo horário devagar.</line>
+        <line>Você não tem onde estar, e isso aparece.</line>
+      </script>
+    </video>
+    <video>
+      <title>A arte delicada de fazer chá</title>
+      <script>
+        <line>Primeiro, a água. Ela pode ir no ritmo dela, e você também.</line>
+        <line>As folhas não têm pressa, então você também não precisa ter.</line>
+        <line>Por três minutos não há nada para consertar.</line>
+        <line>Esse era um vídeo sobre chá, e também sobre todo o resto.</line>
+      </script>
+    </video>
+    <video>
+      <title>Reorganizei meu cantinho de leitura (gasto zero)</title>
+      <script>
+        <line>Tudo andou dois metros para a esquerda, mais perto da janela.</line>
+        <line>Nada foi comprado. Um cobertor foi promovido.</line>
+        <line>A cadeira agora olha para a calma em vez de para a tomada.</line>
+        <line>Custo total: zero. Melhora total: absurda.</line>
+      </script>
+    </video>
+    <video>
+      <title>O que 10 anos de caminhada me ensinaram</title>
+      <script>
+        <line>Caminei pelo mesmo circuito por dez anos e nunca enjoou.</line>
+        <line>O truque nunca foi o caminho. Era sair de casa.</line>
+        <line>Dez minutos lá fora valem uma hora de scroll.</line>
+        <line>Enfim. O bule está no fogo. Esse é o vídeo inteiro.</line>
+      </script>
+    </video>
+    <video>
+      <title>Um dia na vida de um faroleiro</title>
+      <script>
+        <line>A manhã começa com o tempo e termina com luz.</line>
+        <line>O mar faz quase toda a conversa, e não está pedindo resposta.</line>
+        <line>À tarde eu dou brilho na lâmpada, que também é o trabalho inteiro.</line>
+        <line>À noite a luz gira, e o mundo agradece baixinho.</line>
+      </script>
+    </video>
+    <video>
+      <title>Por que gatos sovam cobertores</title>
+      <script>
+        <line>Ninguém sabe ao certo, o que é muito a cara dos gatos.</line>
+        <line>A teoria principal é que parece o lugar mais seguro do mundo.</line>
+        <line>Que, pensando bem, é toda uma filosofia de vida num gesto pequeno e peludo.</line>
+        <line>Fim da aula de ciência. Você já pode voltar para a calma.</line>
+      </script>
+    </video>
+    <video>
+      <title>Deixei meu gato planejar todo o meu dia</title>
+      <script>
+        <line>Agenda: dormir, janela, café da manhã, sol, dormir.</line>
+        <line>Foi o dia menos produtivo e mais descansado do ano.</line>
+        <line>Perto da terceira hora, o plano começou a fazer sentido.</line>
+        <line>Fiz nada da lista duas vezes. Nota dez.</line>
+      </script>
+    </video>
+    <video>
+      <title>Um mês sem celular: resultados honestos</title>
+      <script>
+        <line>Na primeira semana fiquei conferindo um bolso que não existia.</line>
+        <line>Na segunda semana as noites ficaram mais longas e silenciosas.</line>
+        <line>No fim eu tinha lido quatro livros e olhado uma mariposa por onze minutos.</line>
+        <line>Resultado honesto: o celular também ficou bem sem mim.</line>
+      </script>
+    </video>
+    <video>
+      <title>Um pequeno ritual noturno</title>
+      <script>
+        <line>Deixe de lado a correria do dia.</line>
+        <line>Prepare uma bebida quente e veja a luz diminuir.</line>
+        <line>Não existe um jeito perfeito de terminar o dia.</line>
+      </script>
+    </video>
+    <video>
+      <title>A alegria de um caminho conhecido</title>
+      <script>
+        <line>Faça o mesmo caminho de ontem.</line>
+        <line>Repare em algo pequeno que passou despercebido.</line>
+        <line>Lugares comuns guardam surpresas tranquilas.</line>
+      </script>
+    </video>
+  </narrated>
+  <ambient>
+    <video>
+      <title>3 horas de chuva num telhado de zinco - sem anúncios, sem conversa</title>
+      <soundscape>rain</soundscape>
+      <minutes>180</minutes>
+    </video>
+    <video>
+      <title>8 horas de tempestades distantes para dormir fundo</title>
+      <soundscape>thunder</soundscape>
+      <minutes>480</minutes>
+    </video>
+    <video>
+      <title>Ondas do mar em seixos lisos, em tempo real</title>
+      <soundscape>waves</soundscape>
+      <minutes>240</minutes>
+    </video>
+    <video>
+      <title>Uma lareira estalando para uma noite lenta</title>
+      <soundscape>fire</soundscape>
+      <minutes>180</minutes>
+    </video>
+    <video>
+      <title>Canto de pássaros da manhã num jardim tranquilo</title>
+      <soundscape>birds</soundscape>
+      <minutes>90</minutes>
+    </video>
+    <video>
+      <title>Um riacho borbulhando na floresta</title>
+      <soundscape>creek</soundscape>
+      <minutes>120</minutes>
+    </video>
+    <video>
+      <title>Vento entre pinheiros, lá no alto da montanha</title>
+      <soundscape>forest</soundscape>
+      <minutes>180</minutes>
+    </video>
+    <video>
+      <title>Murmulho de cafeteria vindo da mesa do canto</title>
+      <soundscape>cafe</soundscape>
+      <minutes>120</minutes>
+    </video>
+    <video>
+      <title>Sinos de vento numa varanda de verão</title>
+      <soundscape>chimes</soundscape>
+      <minutes>90</minutes>
+    </video>
+    <video>
+      <title>Sinos de igreja distantes do outro lado do vale</title>
+      <soundscape>bells</soundscape>
+      <minutes>120</minutes>
+    </video>
+    <video>
+      <title>Um gato ronronando, enroladinho e tranquilo</title>
+      <soundscape>purr</soundscape>
+      <minutes>60</minutes>
+    </video>
+    <video>
+      <title>Um relógio antigo ticando numa sala silenciosa</title>
+      <soundscape>clock</soundscape>
+      <minutes>120</minutes>
+    </video>
+    <video>
+      <title>Um vinil estalando num estúdio na meia-luz</title>
+      <soundscape>vinyl</soundscape>
+      <minutes>150</minutes>
+    </video>
+    <video>
+      <title>Neve caindo sobre uma vila adormecida</title>
+      <soundscape>snow</soundscape>
+      <minutes>180</minutes>
+    </video>
+    <video>
+      <title>Uma biblioteca silenciosa numa tarde de chuva</title>
+      <soundscape>library</soundscape>
+      <minutes>120</minutes>
+    </video>
+    <video>
+      <title>Loops de violão lofi pra relaxar</title>
+      <soundscape>lofi</soundscape>
+      <minutes>180</minutes>
+    </video>
+    <video>
+      <title>2 horas sem nada acontecendo (e ajuda)</title>
+      <soundscape>still</soundscape>
+      <minutes>120</minutes>
+    </video>
+    <video>
+      <title>Um trem noturno atravessando o interior</title>
+      <soundscape>train</soundscape>
+      <minutes>150</minutes>
+    </video>
+    <video>
+      <title>Vento suave pela janela aberta</title>
+      <soundscape>wind</soundscape>
+      <minutes>12</minutes>
+    </video>
+    <video>
+      <title>Uma tarde tranquila à beira-mar</title>
+      <soundscape>waves</soundscape>
+      <minutes>12</minutes>
+    </video>
+    <video>
+      <title>Chuva sobre um telhado silencioso</title>
+      <soundscape>rain</soundscape>
+      <minutes>12</minutes>
+    </video>
+  </ambient>
+  <gameplay>
+    <titleTemplates>
+      <line>Uma partida tranquila de {game}</line>
+      <line>Assistindo a {game} sem pressa</line>
+      <line>Jogo relaxante: {game}</line>
+    </titleTemplates>
+    <opening>
+      <line>Boas-vindas. Não é preciso fazer nada além de observar.</line>
+      <line>Vamos passar um tempinho tranquilo com este jogo.</line>
+    </opening>
+    <transition>
+      <line>Não há pressa para chegar ao próximo momento.</line>
+      <line>Até os pequenos movimentos têm seu próprio ritmo.</line>
+      <line>Deixe os olhos acompanharem o movimento.</line>
+    </transition>
+    <ending>
+      <line>Obrigado por compartilhar este momento de calma.</line>
+      <line>Podemos parar por aqui por enquanto.</line>
+    </ending>
+    <game id="jump">
+      <name>Saltos</name>
+      <line>O pequeno saltador sobe de plataforma em plataforma.</line>
+      <line>Cada aterrissagem abre uma nova chance de subir.</line>
+    </game>
+    <game id="runner">
+      <name>Corredor</name>
+      <line>O corredor segue a trilha e salta os obstáculos.</line>
+      <line>O ritmo de cada salto mantém a corrida em movimento.</line>
+    </game>
+    <game id="flapper">
+      <name>Pássaro</name>
+      <line>O pássaro plana por uma série de passagens estreitas.</line>
+      <line>Subir ou descer um pouquinho faz toda a diferença.</line>
+    </game>
+    <game id="slidey">
+      <name>Escorregador</name>
+      <line>A bolinha desce uma pista colorida recolhendo moedas.</line>
+      <line>Observe as curvas enquanto ela se aproxima das moedas.</line>
+    </game>
+    <game id="number">
+      <name>Números</name>
+      <line>Os números aumentam enquanto todos contam juntos.</line>
+      <line>Uma pequena soma de cada vez forma um total impressionante.</line>
+    </game>
+    <game id="stacker">
+      <name>Torre</name>
+      <line>Os blocos deslizam para cima de uma torre que cresce.</line>
+      <line>Um bom encaixe deixa mais espaço para o próximo bloco.</line>
+    </game>
+    <game id="surfer">
+      <name>Surfista</name>
+      <line>Seguimos pelos trilhos na altura dos olhos.</line>
+      <line>Uma mudança rápida de faixa revela outra fileira de moedas.</line>
+    </game>
+    <game id="exploresky">
+      <name>Explorar o céu</name>
+      <line>Flutuamos suavemente entre as nuvens com um pequeno planador.</line>
+      <line>A mudança da luz transforma o céu.</line>
+    </game>
+    <game id="exploreocean">
+      <name>Explorar o oceano</name>
+      <line>A luz dança na água enquanto passamos por criaturas marinhas.</line>
+      <line>Peixes e águas-vivas passam sem pressa.</line>
+    </game>
+    <game id="exploreroad">
+      <name>Explorar a estrada</name>
+      <line>Seguimos uma estrada aberta por paisagens que mudam.</line>
+      <line>A estrada faz uma curva e outra placa aparece.</line>
+    </game>
+    <game id="orbitgarden">
+      <name>Jardim orbital</name>
+      <line>Recolhemos pequenas sementes enquanto giramos pelos anéis.</line>
+    </game>
+    <game id="lanterndrift">
+      <name>Lanterna flutuante</name>
+      <line>A lanterna desliza suavemente pelos arcos luminosos.</line>
+    </game>
+    <game id="pebblecatch">
+      <name>Pega pedras</name>
+      <line>A cesta recolhe as pedrinhas que caem do céu.</line>
+    </game>
+    <intro>
+      <line>Olá, pessoal! Hoje vamos curtir uma partida sem pressa e ver até onde chegamos.</line>
+    </intro>
+    <commentary>
+      <line>Beleza, estamos pegando o ritmo. Melhor olhar um pouco à frente.</line>
+      <line>Vamos manter a calma e preparar o próximo movimento.</line>
+      <line>O que você faria nesta parte? Eu prefiro esperar uma boa oportunidade.</line>
+      <line>Gosto de como o ritmo da partida muda aos poucos.</line>
+      <line>Não quero comemorar antes da hora. Vamos ver o que acontece.</line>
+      <line>Uma pequena decisão pode mudar o próximo momento.</line>
+      <line>Um erro não é o fim da sessão; vamos em frente.</line>
+      <line>Estamos chegando ao final, vamos aproveitar mais um pouquinho.</line>
+    </commentary>
+    <outro>
+      <line>Obrigado por assistir! Até o próximo vídeo.</line>
+    </outro>
+    <events>
+      <event type="overtaken">
+        <line>Opa, {name} acabou de me ultrapassar! Agora estou na posição {rank}. Vamos tentar recuperar.</line>
+      </event>
+      <event type="overtake">
+        <line>Boa! Passamos {name}, agora estamos na posição {rank}.</line>
+      </event>
+      <event type="milestone">
+        <line>Legal, chegamos a {value}! Vamos continuar.</line>
+      </event>
+      <event type="train_dodge">
+        <line>Ufa, esse trem estava perto! Mudamos de faixa bem a tempo.</line>
+      </event>
+      <event type="restart">
+        <line>Nova partida! Vamos tentar de novo.</line>
+      </event>
+      <event type="perfect">
+        <line>Que encaixe perfeito!</line>
+      </event>
+      <event type="magnet">
+        <line>O ímã está ligado!</line>
+      </event>
+      <event type="bonus">
+        <line>Boa pegada, um bônus!</line>
+      </event>
+      <event type="pass">
+        <line>Passamos! Vamos para o próximo.</line>
+      </event>
+      <event type="phase">
+        <line>A luz está mudando, que bonito.</line>
+      </event>
+      <event type="crash">
+        <line>Ah não, batemos! Vamos tentar de novo.</line>
+      </event>
+      <event type="streak">
+        <line>Já são {value} seguidos! Vamos tentar manter essa sequência.</line>
+      </event>
+    </events>
+  </gameplay>
+  <storyExpansion>
+    <line>Vamos dedicar um momento aos detalhes desta cena. Não precisamos chegar a lugar nenhum.</line>
+    <line>Repare no ritmo das pequenas mudanças. O tempo passa mesmo quando não fazemos nada.</line>
+    <line>Às vezes um detalhe cotidiano surpreende quando observamos com calma.</line>
+    <line>Vamos deixar um pouco de silêncio entre uma reflexão e a próxima.</line>
+    <line>Gosto da sensação de conhecer um lugar sem precisar explorá-lo por completo.</line>
+    <line>Imagine como esta cena mudaria pela manhã ou no fim da tarde.</line>
+    <line>Não precisamos de uma conclusão espetacular.</line>
+    <line>Veja como tudo parece diferente quando nos permitimos prestar atenção.</line>
+    <line>Que pequeno detalhe você vai lembrar depois do vídeo?</line>
+    <line>Antes de terminar, vamos voltar mentalmente ao começo da cena.</line>
+  </storyExpansion>
+</chillvideo>
